@@ -31,8 +31,7 @@ try {
       retries: 5,
       initialDelay: 250,
       shouldRetry: (error) => !String(error).includes("HTTP 4"),
-      onRetry: ({ attempt, delay }) =>
-        console.warn(`retry #${attempt} in ${delay}ms`),
+      onRetry: ({ attempt, delay }) => console.warn(`retry #${attempt} in ${delay}ms`),
       signal: controller.signal,
     },
   );
